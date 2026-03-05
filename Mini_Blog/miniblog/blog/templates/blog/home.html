@@ -1,0 +1,19 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<div class="col-sm-10">
+    <h3 class="text-white my-5">Home Page</h3>
+    {% for post in posts %}
+        <div class="jumbotron jumbo-color jumbotron-fluid my-4 py-4">
+            <div class="container">
+                {% comment %} why font-weight-bold not set {% endcomment %}
+                <h1 class="display-4 font-weight-bold">{{post.title}}</h1>
+                <p class="lead ">{{post.desc}}</p>
+            </div>    
+        </div>
+    {% endfor %}
+</div>
+
+
+
+{% endblock content %}
